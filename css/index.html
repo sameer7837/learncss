@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn CSS Basics</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar">
+        <div class="logo">CSS Basics</div>
+        <ul class="nav-links">
+          <li><a href="#selectors">Selectors</a></li>
+          <li><a href="#box-model">Box Model</a></li>
+          <li><a href="#layout">Layout</a></li>
+          <li><a href="#responsive">Responsive</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Beginner Guide</p>
+          <h1>Learn CSS Step by Step</h1>
+          <p class="subtitle">
+            CSS makes your HTML look beautiful. Learn how to style text, colors,
+            layout, spacing, and responsive design.
+          </p>
+          <a class="primary-btn" href="#selectors">Start Learning</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="selectors" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">1. Selectors</p>
+          <h2>Target HTML elements</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Element Selector</h3>
+            <p>Styles all matching tags like p, h1, div.</p>
+            <pre>p { color: blue; }</pre>
+          </article>
+
+          <article class="card">
+            <h3>Class Selector</h3>
+            <p>Styles elements with the same class name.</p>
+            <pre>.card { border: 1px solid #ddd; }</pre>
+          </article>
+
+          <article class="card">
+            <h3>ID Selector</h3>
+            <p>Targets one unique element on the page.</p>
+            <pre>#main-title { font-size: 2rem; }</pre>
+          </article>
+        </div>
+      </section>
+
+      <section id="box-model" class="content-section alt-section">
+        <div class="section-heading">
+          <p class="eyebrow">2. Box Model</p>
+          <h2>Every element is a box</h2>
+        </div>
+
+        <div class="box-demo">
+          <div class="box sample-box">
+            <h3>Content</h3>
+            <p>Padding, border, and margin shape the space.</p>
+          </div>
+        </div>
+
+        <div class="code-box">
+          <pre>
+.box {
+  width: 250px;
+  padding: 20px;
+  border: 2px solid #4f46e5;
+  margin: 20px auto;
+}</pre>
+        </div>
+      </section>
+
+      <section id="layout" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">3. Layout</p>
+          <h2>Arrange content with Flexbox and Grid</h2>
+        </div>
+
+        <div class="layout-demo">
+          <div class="flex-row">
+            <div class="mini-box red">One</div>
+            <div class="mini-box blue">Two</div>
+            <div class="mini-box green">Three</div>
+          </div>
+        </div>
+
+        <div class="code-box">
+          <pre>
+.flex-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}</pre>
+        </div>
+      </section>
+
+      <section id="responsive" class="content-section alt-section">
+        <div class="section-heading">
+          <p class="eyebrow">4. Responsive Design</p>
+          <h2>Make pages work on mobile and desktop</h2>
+        </div>
+
+        <div class="responsive-demo">
+          <div class="device mobile">Mobile</div>
+          <div class="device tablet">Tablet</div>
+          <div class="device desktop">Desktop</div>
+        </div>
+
+        <div class="code-box">
+          <pre>
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}</pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Start with the basics: selectors, colors, spacing, layout, and responsiveness.</p>
+    </footer>
+  </body>
+</html>
